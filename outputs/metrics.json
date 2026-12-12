@@ -1,0 +1,53 @@
+{
+  "train_rows": 242,
+  "test_rows": 61,
+  "accuracy": 0.8852,
+  "precision": 0.8182,
+  "recall": 0.9643,
+  "f1": 0.8852,
+  "roc_auc": 0.9551,
+  "confusion_matrix": [
+    [
+      27,
+      6
+    ],
+    [
+      1,
+      27
+    ]
+  ],
+  "top_features": [
+    {
+      "feature": "thal",
+      "mean_abs_shap": 0.1034
+    },
+    {
+      "feature": "major_vessels",
+      "mean_abs_shap": 0.1027
+    },
+    {
+      "feature": "chest_pain_type",
+      "mean_abs_shap": 0.0868
+    },
+    {
+      "feature": "oldpeak",
+      "mean_abs_shap": 0.0513
+    },
+    {
+      "feature": "max_heart_rate",
+      "mean_abs_shap": 0.0439
+    },
+    {
+      "feature": "exercise_angina",
+      "mean_abs_shap": 0.0401
+    },
+    {
+      "feature": "sex",
+      "mean_abs_shap": 0.0391
+    },
+    {
+      "feature": "slope",
+      "mean_abs_shap": 0.0351
+    }
+  ]
+}
